@@ -1,0 +1,26 @@
+Minimal Neural QEC Decoder
+
+Surface code:
+  family: rotated_memory_x
+  distance: 3
+  rounds: 3
+
+Noise:
+  after_clifford_depolarization: 0.005
+
+Data:
+  total shots: 50000
+  test shots: 7500
+  logical flip fraction: 0.053540
+
+Results:
+  always-zero logical error rate: 0.050667
+  MLP logical error rate (threshold 0): 0.016533
+  GNN logical error rate (threshold 0): 0.012267
+  MLP logical error rate (validation-calibrated threshold): 0.008667
+  GNN logical error rate (validation-calibrated threshold): 0.011333
+  MWPM logical error rate: 0.005600
+
+Validation-selected logit thresholds:
+  MLP: 3.338335
+  GNN: 0.987810
